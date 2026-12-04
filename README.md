@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [The One-Sentence Office Joke-Off](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87).
 
-The program writes one original office-life joke, in a single sentence under 200 characters, to `/output/entry.txt`. The joke turns on an AI notetaker assigning action items from a meeting the narrator missed, so the transcript becomes the new manager.
+The program writes one original office-life joke, in a single sentence under 200 characters, to `/output/entry.txt`. The joke turns on an AI notetaker assigning three action items from a meeting the narrator missed, then promoting Speaker 2 for approving all three with one "sounds good".
 
 Run it with:
 

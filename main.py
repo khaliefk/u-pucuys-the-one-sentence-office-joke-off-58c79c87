@@ -3,8 +3,8 @@
 from pathlib import Path
 
 JOKE = (
-    "Our AI notetaker assigned me three action items from a meeting I missed, "
-    "so my new manager is a transcript."
+    "Our AI notetaker assigned me three action items from a meeting I missed "
+    "and promoted Speaker 2 for approving all three with one 'sounds good'."
 )
 
 
